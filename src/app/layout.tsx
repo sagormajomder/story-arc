@@ -21,13 +21,12 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
     <html
       lang='en'
       className={cn(
-        'h-full',
         'antialiased',
         'font-sans',
         inter.variable,
         playfairDisplayHeading.variable,
       )}>
-      <body className='min-h-full flex flex-col bg-background text-foreground'>
+      <body className='min-h-full bg-background text-foreground'>
         {children}
       </body>
     </html>
